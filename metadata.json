@@ -1,0 +1,5 @@
+{
+  "name": "Dota 2 Ranking System",
+  "description": "Sistema de puntos para salas de Dota 2 con ranking en tiempo real y administración de jugadores.",
+  "requestFramePermissions": []
+}
